@@ -1,7 +1,7 @@
 # Geme design document
 Naslov igre: <p>
 Datum: <p>
-Inačica: <p>
+Inačica: 0.1 <p>
 Članovi tima: Dominik Černjević
 
 # Sadržaj
