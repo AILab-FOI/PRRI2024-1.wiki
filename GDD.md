@@ -36,7 +36,7 @@ Inačica: <p>
 * Platforme: Platforme na kojima će igra biti objavljena.
 * Sustavski zahtjevi (ako je primjenjivo): strojna oprema, programska oprema, mrežna oprema itd.
 
-# 7. Plan razvoja
+## 7. Plan razvoja
 * Ključne točke: Ključne točke razvoja i njihovi očekivani datumi dovršetka.
 * Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 * Analiza rizika: Potencijalni rizici i strategije ublažavanja.
