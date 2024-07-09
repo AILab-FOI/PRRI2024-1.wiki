@@ -41,7 +41,7 @@ Inačica: 0.8 <p>
 * Glazba: Glazba ima futuristički i akcijski ton, s brzim tempom koji pojačava napetost i uzbuđenje igre.
 
 ## 6. Tehnički opis
-* Stroj igre: Igra je razvijena koristeći Pygame koji je baziran z Python programskom jeziku.
+* Stroj igre: Igra je razvijena koristeći Pygame koji je baziran u Python programskom jeziku.
 * Platforme: Igra će biti objavljena za PC (Windows).
 * Sustavski zahtjevi: <p> 
 1. Strojna oprema: Osnovni PC s 2GB RAM-a, 1 GHz procesor. <p>
@@ -72,7 +72,16 @@ Strategija: Pažljivo planiranje i upravljanje resursima.
 
 ## 9. Dodaci
 * Reference: Klasične platformerske igre poput Super Mario i Contra.
-* Izvori i licence: Bilo koji korišteni izvori (grafika, zvuk, video i sl.) i licence pod kojima su korišteni (npr. GPL, Creative Commons i sl.).
+* Izvori i licence: <p>
+https://opengameart.org/content/2d-soldier-guy-character - vojnik - CC0 <p>
+https://opengameart.org/content/alien-green-character-sprite - alien (green)- CC0 <p>
+https://www.mapeditor.org/ - Tilemap editor <p>
+https://fightswithbears.itch.io/2d-health-and-ammo-pickups - ammo and health <p>
+https://opengameart.org/content/blank-button - button <p>
+ https://opengameart.org/content/ui-buttons-0 - buttons <p>
+https://opengameart.org/content/platformer-music - title audio <p>
+https://opengameart.org/content/collection-gun-sounds - gun fire <p>
+https://opengameart.org/content/8-bit-jump-1 - jump sound <p>
 * Rječnik: <p>
 1. Platformer: Igra u kojoj igrač kontrolira lik koji skače između platformi i izbjegava prepreke. <p>
 2. AI: Umjetna inteligencija neprijatelja u igri.
